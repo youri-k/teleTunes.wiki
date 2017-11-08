@@ -40,3 +40,9 @@ Nachdem ihr eine shell habt könnt ihr eine mysql shell starten: (Passwort = `my
 mysql --host=db -u root -p
 ```
 
+## PhpMyAdmin
+damit uns die Arbeit mit der Datenbank leichter fällt habe ich außerdem eine GUI mitinstalliert. Ihr startet sie mit:
+```
+docker-compose up -d teletunesdbadmin
+```
+Dann könnt ihr euch auch http://localhost:8081 mit `root` und `myTeletunesPw` einloggen
