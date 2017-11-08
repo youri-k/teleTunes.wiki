@@ -41,7 +41,7 @@ mysql --host=db -u root -p
 ```
 
 ## PhpMyAdmin
-damit uns die Arbeit mit der Datenbank leichter fällt habe ich außerdem eine GUI mitinstalliert. Ihr startet sie mit:
+Damit uns die Arbeit mit der Datenbank leichter fällt habe ich außerdem eine GUI mit installiert. Ihr startet sie mit:
 ```
 docker-compose up -d teletunesdbadmin
 ```
