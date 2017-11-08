@@ -46,3 +46,11 @@ Damit uns die Arbeit mit der Datenbank leichter fällt habe ich außerdem eine G
 docker-compose up -d teletunesdbadmin
 ```
 Dann könnt ihr euch auch http://localhost:8081 mit `root` und `myTeletunesPw` einloggen
+
+## Arbeiten
+um an der webapp zu arbeiten beginnt in der `src/server.js`
+
+Bei nodejs muss man den Server nach jeder Änderung neu starten. Das macht ihr mit:
+```
+docker-compose restart teletunes
+```
