@@ -8,7 +8,7 @@ https://docs.docker.com/compose/install/#prerequisites
 ## App installieren
 zuerst clont das git-repo:
 ```
-git@github.com:philipphoberg/teleTunes.git
+git clone git@github.com:philipphoberg/teleTunes.git
 cd teleTunes/webapp
 ```
 Ab jetzt braucht ihr die ganze Zeit **root-Rechte** vergesst also das `sudo` nicht und achtet darauf, dass ihr nach wie vor im `webapp` Verzeichnis seid.
