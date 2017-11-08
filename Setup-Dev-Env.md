@@ -22,8 +22,21 @@ und anschließend könnt ihr die app starten mit:
 docker-compose up teletunes
 ```
 
-wenn ihr wollt dass sie im hintergrund startet könnt ihr auch die `-d` Option ergänzen:
+wenn ihr wollt dass sie im Hintergrund startet könnt ihr auch die `-d` Option ergänzen:
 ```
 docker-compose up -d teletunes
+```
+Die Webapp könnt ihr nun über http://localhost:8080 aufrufen.
+
+Außerdem wurde automatisch eine mysql Datenbank mit erstellt.
+
+Falls ihr eine Shell auf dem nodejs server wollt, nutzt: 
+```
+docker-compose exec teletunes /bin/bash
+```
+
+Nachdem ihr eine shell habt könnt ihr eine mysql shell starten: (Passwort = `myTeletunesPw`)
+```
+mysql --host=db -u root -p
 ```
 
