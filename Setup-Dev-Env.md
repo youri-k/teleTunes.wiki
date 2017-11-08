@@ -39,7 +39,6 @@ Nachdem ihr eine shell habt könnt ihr eine mysql shell starten: (Passwort = `my
 ```
 mysql --host=db -u root -p
 ```
-
 ## PhpMyAdmin
 Damit uns die Arbeit mit der Datenbank leichter fällt habe ich außerdem eine GUI mit installiert. Ihr startet sie mit:
 ```
@@ -54,3 +53,7 @@ Bei nodejs muss man den Server nach jeder Änderung neu starten. Das macht ihr m
 ```
 docker-compose restart teletunes
 ```
+
+
+### Herunterfahren
+Ihr könnt das ganze mit `docker-compose stop` herunterfahren.
