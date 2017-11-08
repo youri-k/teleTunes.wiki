@@ -11,6 +11,7 @@ zuerst clont das git-repo:
 git@github.com:philipphoberg/teleTunes.git
 cd teleTunes/webapp
 ```
+Ab jetzt braucht ihr die ganze Zeit **root-Rechte** vergesst also das `sudo` nicht und achtet darauf, dass ihr nach wie vor im `webapp` Verzeichnis seid.
 
 Dann erstellt ein Docker image (wie ein eigenes OS-Image): Dabei werden alle dependecys aus der `package.json` gelesen. Wenn ihr die verändert müsst ihr diesen Schritt also wiederholen.
 ```
