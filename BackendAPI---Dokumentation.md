@@ -9,7 +9,7 @@ mögliche Parameter:
 
   responseObjekt: { date: "YYYY-MM-DD", sum: Int }
 
-* /maxInteractionsInInterval - aggregiert angefragte Daten für den angegebenen Zeitraum (zzt. immer pro Tag)
+* /maxInteractionsInInterval - aggregiert angefragte Daten für den angegebenen Zeitraum
 mögliche Parameter:
 
   startDate, endDate(String): Datum im Format: YYYY-MM-DD, default: alle verfügbaren Tage
